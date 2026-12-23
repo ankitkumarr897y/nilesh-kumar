@@ -2,10 +2,18 @@
   "name": "Nilesh Kumar — Eduvaani",
   "short_name": "Eduvaani",
   "description": "JAC Board and NEET PYQ with Nilesh Kumar, Giridih.",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "https://nilesh-kumar-blond.vercel.app/",
+  "scope": "https://nilesh-kumar-blond.vercel.app/",
   "display": "standalone",
   "background_color": "#0d0d0e",
   "theme_color": "#0d0d0e",
-  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "https://nilesh-kumar-blond.vercel.app/"
 }

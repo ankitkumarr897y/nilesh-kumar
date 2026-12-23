@@ -8,21 +8,35 @@ IS ZIP ME SAB CODE ROOT ME HAI
 - images/           : hero.webp, about.jpg, gallery-01 se gallery-05.jpg
 - robots.txt, sitemap.xml, llms.txt : Google / AI search ke liye
 
-UPLOAD KAISE KARNA HAI (GitHub + Vercel)
-1. Zip kholo. Andar ki SARI files aur images folder GitHub repo ke root me upload karo.
-   Dhyaan do: index.html root me hona chahiye, kisi folder ke andar nahi.
-2. Vercel me wahi repo import karo. Build command kuch nahi, output folder bhi kuch nahi
-   (static site hai). Deploy dabao, site live ho jayegi.
-3. Netlify / Cloudflare Pages par bhi yahi zip seedha drag-drop ho jayega.
+VERCEL PAR UPDATE
+ZIP extract karke files apne existing Vercel project ki publishing directory mein rakhein.
+index.html aur images folder ek hi level par rakhein. Existing project ko redeploy karein.
+Website ka address https://nilesh-kumar-blond.vercel.app/ hai. Share aur Copy link isi address ko use karte hain.
 
-DOMAIN MILNE KE BAAD (sirf 1 baar)
-Purana ChatGPT preview domain hata diya hai, taaki Google galat link na pakde.
-Apna domain/Vercel link milne par:
-- index.html ke upar DOMAIN NOTE wali jagah canonical lagao, aur og:image,
-  twitter:image, schema me "images/hero.webp" ki jagah poora link lagao
-  (jaise https://APNA-DOMAIN/images/hero.webp).
-- sitemap.xml me APNA-DOMAIN badlo, robots.txt me Sitemap wali line jodo.
-- Phir Google Search Console me sitemap submit karo.
+SEO AUR GOOGLE SEARCH CONSOLE
+Canonical, social preview, profile, FAQ, sitemap aur robots.txt mein domain set hai.
+Deploy ke baad in links ko khol kar check karein.
+- https://nilesh-kumar-blond.vercel.app/
+- https://nilesh-kumar-blond.vercel.app/robots.txt
+- https://nilesh-kumar-blond.vercel.app/sitemap.xml
+- https://nilesh-kumar-blond.vercel.app/images/hero.webp
+
+1. https://search.google.com/search-console/ par apni website ki property kholein.
+   Agar property nahi hai, URL prefix mein https://nilesh-kumar-blond.vercel.app/ daalein.
+2. Google ke diye hue tareeke se ownership verify karein. Agar HTML tag chunein,
+   Google ka diya hua exact meta tag index.html ke head mein daal kar redeploy karein.
+   Verify karne ke baad tag rehne dein.
+3. Sitemaps mein sitemap.xml submit karein.
+4. URL Inspection mein https://nilesh-kumar-blond.vercel.app/ check karein aur Request Indexing chunein.
+5. Social preview ke liye website ka link share karke title aur photo check karein.
+
+Google par indexing aur ranking ki guarantee nahi hai. Is ZIP se koi submission nahi hua hai.
+Is site mein sections ek hi page par hain, isliye sitemap mein ek hi page hai.
+
+Google ki guide
+https://support.google.com/webmasters/answer/9008080
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl
 
 WEBSITE ME KYA-KYA HAI
 - Luxury Dark (default), Ivory Light, Royal Emerald — 3 theme, choice yaad rehti hai

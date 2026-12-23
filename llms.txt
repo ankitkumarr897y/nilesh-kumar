@@ -1,11 +1,12 @@
-# Nilesh Kumar (Nilesh Shrivastav, @nilesh_shrivastav___)
+# Nilesh Kumar ( @nilesh_shrivastav___)
 > Educator and creator of Eduvaani in Giridih, Jharkhand, India. Public lessons cover JAC Board preparation, JAC previous year questions and NEET previous year questions.
 
 ## Portfolio
-- [About Nilesh](/#about)
-- [Eduvaani and videos](/#eduvaani)
-- [Frequently asked questions](/#faq)
-- [Contact and directions](/#contact)
+- [Nilesh Kumar — Eduvaani](https://nilesh-kumar-blond.vercel.app/)
+- [About Nilesh](https://nilesh-kumar-blond.vercel.app/#about)
+- [Eduvaani and videos](https://nilesh-kumar-blond.vercel.app/#eduvaani)
+- [Frequently asked questions](https://nilesh-kumar-blond.vercel.app/#faq)
+- [Contact and directions](https://nilesh-kumar-blond.vercel.app/#contact)
 
 ## Public profiles
 - [Eduvaani on YouTube](https://youtube.com/@eduvaani-r2i)
