@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Domain milne ke baad neeche wali line jodo (APNA-DOMAIN badal kar):
+# Sitemap: https://APNA-DOMAIN/sitemap.xml
